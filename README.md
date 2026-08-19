@@ -78,6 +78,7 @@ We encourage contributions from the community, so if you have a favorite develop
 
   - [ToolHover](https://toolhover.com) - Free online developer utilities including JSON formatter & validator, password generator, hash
   generator, Base64 encoder/decoder, text counter & converter, and QR code generator.
+  - [Sadevz Tools](https://sadevz.com/tools) - Free browser-based utilities for developers, including JSON formatting, regex testing, JWT decoding, hashing, Base64 encoding, password generation, QR codes, and more. No signup required.
 
 #### Integrated Development Environments (IDEs)
 
